@@ -1,4 +1,4 @@
-FROM ghcr.io/rocker-org/devcontainer/tidyverse:4
+FROM ghcr.io/rocker-org/devcontainer/tidyverse:4.5
 
 ## Adapted with thanks from github.com/louisaslett/MISCADA
 
